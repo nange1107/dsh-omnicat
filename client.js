@@ -13,8 +13,25 @@ window.__ModuleLoader__.load({
     const h = React.createElement;
 
     const NS = 'wanfagame-dsh';
-    const DEFAULT_BASE = 'https://wanfagame.com';
+    const DEFAULT_BASE = 'https://omnicat.cn';
     const BASE_KEY = 'wanfagame.dsh.baseUrl';
+
+    function loadStoredBase() {
+      try {
+        const saved = localStorage.getItem(BASE_KEY);
+        if (!saved) return DEFAULT_BASE;
+        const url = new URL(saved);
+        if (url.hostname === 'wanfagame.com' || url.hostname.endsWith('.wanfagame.com')) {
+          url.hostname = 'omnicat.cn';
+          const next = url.toString().replace(/\/$/, '');
+          localStorage.setItem(BASE_KEY, next);
+          return next;
+        }
+        return saved.replace(/\/$/, '');
+      } catch {
+        return DEFAULT_BASE;
+      }
+    }
 
     const ZH = {
       'action.title': '全能猫 AI',
@@ -900,13 +917,7 @@ window.__ModuleLoader__.load({
 
     function Panel({ ctx, t }) {
       const isOpen = useOpenState();
-      const [baseUrl, setBaseUrl] = useState(() => {
-        try {
-          return localStorage.getItem(BASE_KEY) || DEFAULT_BASE;
-        } catch {
-          return DEFAULT_BASE;
-        }
-      });
+      const [baseUrl, setBaseUrl] = useState(loadStoredBase);
       const [phase, setPhase] = useState('loading');
       const [data, setData] = useState(null);
       const [error, setError] = useState('');

@@ -19,7 +19,7 @@
 
 插件市场上架后，可在 DSH 的 **Plugins / 插件** 页面搜索 `wanfagame-dsh` 安装。上架前也可以从 GitHub Release 下载预构建包：
 
-1. 打开 [Releases](https://github.com/nange1107/dsh-wanfa/releases)，下载 `wanfagame-dsh-0.1.3.tgz`。
+1. 打开 [Releases](https://github.com/nange1107/dsh-wanfa/releases)，下载 `wanfagame-dsh-0.1.4.tgz`。
 2. 在 DSH 的 **Plugins / 插件** 页面选择「从文件安装」，选中该 `.tgz`。
 3. 安装后在左侧边栏底部点击「全能猫 AI」即可打开面板。
 
@@ -37,7 +37,7 @@
 
 ## 安全与隐私
 
-- 插件只把登录请求发往你在面板中填写的站点地址（默认 `https://wanfagame.com`），不经过任何第三方。
+- 插件只把登录请求发往你在面板中填写的站点地址（默认 `https://omnicat.cn`），不经过任何第三方。
 - Host 端只监听 DSH 本机的 `/api/wanfa/*` 路由，并校验 Host / Origin。
 - 会话 Cookie 存放在 DSH 本地 credentials，不写入日志、不返回给网页脚本。
 - 不收集对话内容，不上传 DSH 会话数据；一键测试只发送固定提示词，并展示平台返回的用量与费用。
@@ -72,7 +72,7 @@ npm pack --dry-run
 
 - 站点需提供全能猫 AI 的公开 API（`/api/public/*`、`/api/auth/login`、`/api/me`、`/api/keys`、`/api/me/quick-test`）。
 - 需要 DSH 支持 `sidebar.footer.action` slot（当前 0.2.x 版本已支持）。
-- 默认站点 `https://wanfagame.com` 可在登录页修改。
+- 默认站点 `https://omnicat.cn` 可在登录页修改。
 
 ## License
 

@@ -28,7 +28,7 @@
 - 密码只在本次登录请求中使用，不落盘。
 - `wf_session` 会话 Cookie 保存在 DSH 本机 credentials 文件（`wanfa.session`），不上传、不写日志。
 - 退出登录会清除本机会话。
-- 默认站点 `https://wanfagame.com`，可在登录界面改为自建/测试地址；Host 端要求远程地址必须 HTTPS。
+- 默认站点 `https://omnicat.cn`，可在登录界面改为自建/测试地址；Host 端要求远程地址必须 HTTPS。
 
 ## 数据流
 
@@ -36,7 +36,7 @@
 DSH 面板
   └─(本机 HTTP) /api/wanfa/*
         └─ Host 插件（校验本机 Host/Origin）
-              └─(HTTPS) https://wanfagame.com/api/*
+              └─(HTTPS) https://omnicat.cn/api/*
                     ├─ /api/auth/login        登录换 Cookie
                     ├─ /api/me                余额/用户
                     ├─ /api/dashboard         今日/近 7 日用量
@@ -45,7 +45,7 @@ DSH 面板
                     └─ /api/me/quick-test     真实短请求
 ```
 
-插件不代理用户的业务请求；你在其他工具里调用全能猫 AI API 时，仍然直接访问 `https://wanfagame.com/v1`。
+插件不代理用户的业务请求；你在其他工具里调用全能猫 AI API 时，仍然直接访问 `https://omnicat.cn/v1`。
 
 ## 权限与边界
 

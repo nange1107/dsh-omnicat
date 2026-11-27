@@ -8,7 +8,7 @@
  *
  * 不保存邮箱密码，不转发上游密钥，不绕过站点计费。
  */
-const DEFAULT_BASE_URL = 'https://wanfagame.com';
+const DEFAULT_BASE_URL = 'https://omnicat.cn';
 const SESSION_REF = 'wanfa.session';
 const MAX_BODY = 64 * 1024;
 const LOOPBACK = new Set(['127.0.0.1', 'localhost', '::1', '[::1]']);

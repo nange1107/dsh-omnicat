@@ -17,13 +17,13 @@
 
 ## 安装
 
-在 DSH 的 **Plugins / 插件** 页面搜索 `wanfagame-dsh` 并安装；也可以从 npm 安装到当前 profile：
+插件市场上架后，可在 DSH 的 **Plugins / 插件** 页面搜索 `wanfagame-dsh` 安装。上架前也可以从 GitHub Release 下载预构建包：
 
-```bash
-dsh plugin --profile web add wanfagame-dsh
-```
+1. 打开 [Releases](https://github.com/nange1107/dsh-wanfa/releases)，下载 `wanfagame-dsh-0.1.1.tgz`。
+2. 在 DSH 的 **Plugins / 插件** 页面选择「从文件安装」，选中该 `.tgz`。
+3. 安装后在左侧边栏底部点击「万法 AI」即可打开面板。
 
-安装后在左侧边栏底部点击「万法 AI」即可打开面板。
+本地开发时也可以把本仓库目录直接作为插件安装。
 
 ## 使用
 

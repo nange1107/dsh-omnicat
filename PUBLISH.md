@@ -4,36 +4,32 @@
 
 - 插件已在本地 DSH（desktop profile）安装并验证：
   - 侧边栏入口、登录、余额、模型分时价、Key 列表/创建、一键测试均可用；
-  - `npm pack --dry-run` 通过，包名 `wanfagame-dsh` 在 npm 上可用（404 未占用）。
-- 当前环境没有 `git` / `gh`，npm 也未登录，因此**不能**直接 push GitHub 或 `npm publish`；这一步需要你提供权限。
+  - `npm pack --dry-run` 通过，包名 `dsh-omnicat` 在 npm 上可用（404 未占用）。
+- GitHub 仓库：`https://github.com/nange1107/dsh-omnicat`
+- 市场 PR：`https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/19190`
 
 ## 一次发布需要三件事
 
-1. 一个 GitHub 仓库（公开），例如 `https://github.com/<你的账号>/wanfagame-dsh`
+1. GitHub 仓库（公开）`https://github.com/nange1107/dsh-omnicat`
 2. npm 账号登录（或 `NPM_TOKEN`）
 3. 向 `awesome-dsh-plugin` 提 PR 的 GitHub 权限（fork + PR，或 token）
 
 ## 步骤
 
-### 1. 建仓库并推代码
-
-把 `plugins/dsh-wanfa` 整个目录作为仓库根：
+### 1. 推代码
 
 ```bash
-cd plugins/dsh-wanfa
-git init
+cd plugins/dsh-omnicat
 git add .
-git commit -m "feat: OmniCat AI sidebar plugin for DeepSeek Harness"
-git branch -M main
-git remote add origin https://github.com/<owner>/wanfagame-dsh.git
-git push -u origin main
+git commit -m "feat: dsh-omnicat sidebar plugin for DeepSeek Harness"
+git push
 ```
 
 并确认：
 
 - 仓库 Settings → Topics 添加 `dsh-plugin`；
-- `package.json` 的 `repository.url` 改成真实地址；
-- README 里的截图路径能正常显示。
+- `package.json` 的 `repository.url` 指向真实地址；
+- README 不包含截图（按当前要求）。
 
 ### 2. 发布 npm
 
@@ -53,13 +49,13 @@ npm pack --dry-run
 
 Fork `awesome-dsh-plugin`，新增一个文件（只加这一个文件，不改 README）：
 
-`data/plugins/<owner>__wanfagame-dsh.yml`
+`data/plugins/nange1107__dsh-omnicat.yml`
 
 模板：
 
 ```yaml
-name: <owner>/wanfagame-dsh
-url: https://github.com/<owner>/wanfagame-dsh
+name: nange1107/dsh-omnicat
+url: https://github.com/nange1107/dsh-omnicat
 category: usage
 description:
   en: >-
@@ -68,7 +64,8 @@ description:
   zh: >-
     全能猫 AI 的 DeepSeek Harness 侧边栏插件：余额、赠送金、今日用量、
     DeepSeek/GLM 分时价格、API Key 管理与一键连通性测试。
-icon: https://raw.githubusercontent.com/<owner>/wanfagame-dsh/main/icon.png
+icon: https://raw.githubusercontent.com/nange1107/dsh-omnicat/main/icon.png
+tarball: https://github.com/nange1107/dsh-omnicat/releases/download/v0.1.5/dsh-omnicat-0.1.5.tgz
 ```
 
 要求（市场 CI）：

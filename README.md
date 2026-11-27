@@ -1,10 +1,8 @@
-# 全能猫 AI · OmniCat AI for DeepSeek Harness
+# dsh-omnicat · 全能猫 AI for DeepSeek Harness
 
 在 DeepSeek Harness 侧边栏里直接查看 **全能猫 AI** 账户余额、赠送金、今日用量、DeepSeek / GLM 分时价格和 API Key，并可以一键做一次真实连通性测试。
 
 > 全能猫 AI：OpenAI 兼容的 DeepSeek / GLM API 中转，按 token 计费，支持人民币充值与赠送金。
-
-![概览](docs/overview.png)
 
 ## 功能
 
@@ -17,9 +15,9 @@
 
 ## 安装
 
-插件市场上架后，可在 DSH 的 **Plugins / 插件** 页面搜索 `wanfagame-dsh` 安装。上架前也可以从 GitHub Release 下载预构建包：
+插件市场上架后，可在 DSH 的 **Plugins / 插件** 页面搜索 `dsh-omnicat` 安装。上架前也可以从 GitHub Release 下载预构建包：
 
-1. 打开 [Releases](https://github.com/nange1107/dsh-wanfa/releases)，下载 `wanfagame-dsh-0.1.4.tgz`。
+1. 打开 [Releases](https://github.com/nange1107/dsh-omnicat/releases)，下载 `dsh-omnicat-0.1.5.tgz`。
 2. 在 DSH 的 **Plugins / 插件** 页面选择「从文件安装」，选中该 `.tgz`。
 3. 安装后在左侧边栏底部点击「全能猫 AI」即可打开面板。
 
@@ -62,11 +60,7 @@ npm pack --dry-run
 - `client.js`：Web 客户端，注册侧边栏按钮和浮动面板。
 - `cordis.patch.yml`：DSH bundle patch。
 - `locale/`：中英文文案。
-- `docs/`：详情与截图。
-
-## 截图
-
-![模型价格与分时计费](docs/models.png)
+- `docs/`：使用详情。
 
 ## 兼容性
 

@@ -1,4 +1,4 @@
-# 全能猫 AI for DeepSeek Harness
+# dsh-omnicat · 全能猫 AI for DeepSeek Harness
 
 把全能猫 AI 的账户能力放进 DeepSeek Harness：不用离开 DSH，就能看余额、查价格、管理 API Key，并做一次真实连通性测试。
 
@@ -13,14 +13,10 @@
 
 ## 界面
 
-![概览](overview.png)
-
 - **总览**：可用余额、本金、赠送金、今日请求/消费、当前计费时段、人工到账承诺与服务时段。
 - **模型价格**：DeepSeek 高峰/空闲双价，GLM 固定价；同时显示官方价，便于判断 9 折力度。
 - **API Key**：列表、创建、删除；新 Key 只显示一次，直接复制到剪贴板。
 - **一键测试**：由服务端创建临时 Key 发起一条短请求，结果里显示模型回复、tokens、费用和余额变化。
-
-![模型价格](models.png)
 
 ## 登录与凭据
 

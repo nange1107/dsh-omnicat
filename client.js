@@ -6,27 +6,31 @@
  * 浏览器不直接接触站点 Cookie。
  */
 window.__ModuleLoader__.load({
-  id: 'wanfagame-dsh',
+  id: 'dsh-omnicat',
   factory(require) {
     const React = require('react');
     const { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } = React;
     const h = React.createElement;
 
-    const NS = 'wanfagame-dsh';
+    const NS = 'dsh-omnicat';
     const DEFAULT_BASE = 'https://omnicat.cn';
-    const BASE_KEY = 'wanfagame.dsh.baseUrl';
+    const BASE_KEY = 'omnicat.dsh.baseUrl';
+    const LEGACY_BASE_KEY = 'wanfagame.dsh.baseUrl';
 
     function loadStoredBase() {
       try {
-        const saved = localStorage.getItem(BASE_KEY);
+        const saved = localStorage.getItem(BASE_KEY) || localStorage.getItem(LEGACY_BASE_KEY);
         if (!saved) return DEFAULT_BASE;
         const url = new URL(saved);
         if (url.hostname === 'wanfagame.com' || url.hostname.endsWith('.wanfagame.com')) {
           url.hostname = 'omnicat.cn';
           const next = url.toString().replace(/\/$/, '');
           localStorage.setItem(BASE_KEY, next);
+          localStorage.removeItem(LEGACY_BASE_KEY);
           return next;
         }
+        localStorage.setItem(BASE_KEY, saved.replace(/\/$/, ''));
+        localStorage.removeItem(LEGACY_BASE_KEY);
         return saved.replace(/\/$/, '');
       } catch {
         return DEFAULT_BASE;
@@ -179,7 +183,7 @@ window.__ModuleLoader__.load({
 
     // ---- 全局开合状态：侧边栏入口与浮层面板共享 ----
     // 存在 window 上，避免 DSH 客户端热更新后旧/新模块各持一份状态。
-    const OPEN_STORE_KEY = '__wanfaDshOpenStore';
+    const OPEN_STORE_KEY = '__omnicatDshOpenStore';
     const openStore = (() => {
       const root = typeof window !== 'undefined' ? window : globalThis;
       if (!root[OPEN_STORE_KEY]) {
@@ -1059,7 +1063,7 @@ window.__ModuleLoader__.load({
         ctx.effect(() => ctx.locale.register(NS, { zh: ZH, en: EN }));
         const Action = (props) => h(SidebarAction, { ...props, __ctx: ctx });
         ctx.slots.inject('sidebar.footer.action', () =>
-          ctx.slots.register({ name: 'sidebar.footer.action', id: 'wanfagame-dsh', order: 110, label: 'OmniCat AI' }, Action),
+          ctx.slots.register({ name: 'sidebar.footer.action', id: 'dsh-omnicat', order: 110, label: 'OmniCat AI' }, Action),
         );
       },
     };

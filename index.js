@@ -195,7 +195,7 @@ function register(ctx, path, handler) {
           fail(res, err.status, err.message, err.code);
           return;
         }
-        ctx.logger?.warn?.(err, 'wanfagame plugin request failed');
+        ctx.logger?.warn?.(err, 'omnicat plugin request failed');
         fail(res, 500, '插件内部错误，请查看 DSH 日志。', 'internal_error');
       }
     },

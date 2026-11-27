@@ -1,6 +1,6 @@
 {
-  "name": "wanfagame-dsh",
-  "version": "0.1.4",
+  "name": "dsh-omnicat",
+  "version": "0.1.5",
   "description": "全能猫 AI 的 DeepSeek Harness 侧边栏插件：查看余额与赠送金、今日用量、模型分时价格、API Key，并可在 DSH 内一键测试连通性。",
   "type": "module",
   "private": false,
@@ -19,7 +19,7 @@
     "client.js",
     "cordis.patch.yml",
     "locale/*.json",
-    "docs",
+    "docs/DETAIL.md",
     "icon.png",
     "icon-180.png",
     "README.md",
@@ -39,7 +39,7 @@
     "dsh",
     "dsh-plugin",
     "deepseek-harness",
-    "wanfagame",
+    "omnicat",
     "ai-api",
     "usage",
     "balance",
@@ -48,7 +48,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nange1107/dsh-wanfa.git"
+    "url": "git+https://github.com/nange1107/dsh-omnicat.git"
   },
   "homepage": "https://omnicat.cn",
   "license": "MIT",

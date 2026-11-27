@@ -1,0 +1,59 @@
+{
+  "name": "wanfagame-dsh",
+  "version": "0.1.0",
+  "description": "万法 AI 的 DeepSeek Harness 侧边栏插件：查看余额与赠送金、今日用量、模型分时价格、API Key，并可在 DSH 内一键测试连通性。",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.png",
+    "icon-180.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "wanfagame",
+    "ai-api",
+    "usage",
+    "balance",
+    "deepseek",
+    "glm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nange1107/dsh-wanfa.git"
+  },
+  "homepage": "https://wanfagame.com",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  }
+}

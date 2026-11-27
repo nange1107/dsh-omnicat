@@ -65,7 +65,7 @@ description:
     全能猫 AI 的 DeepSeek Harness 侧边栏插件：余额、赠送金、今日用量、
     DeepSeek/GLM 分时价格、API Key 管理与一键连通性测试。
 icon: https://raw.githubusercontent.com/nange1107/dsh-omnicat/main/icon.png
-tarball: https://github.com/nange1107/dsh-omnicat/releases/download/v0.1.5/dsh-omnicat-0.1.5.tgz
+tarball: https://github.com/nange1107/dsh-omnicat/releases/download/v0.1.6/dsh-omnicat-0.1.6.tgz
 ```
 
 要求（市场 CI）：

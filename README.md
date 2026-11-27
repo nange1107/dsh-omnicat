@@ -17,7 +17,7 @@
 
 插件市场上架后，可在 DSH 的 **Plugins / 插件** 页面搜索 `dsh-omnicat` 安装。上架前也可以从 GitHub Release 下载预构建包：
 
-1. 打开 [Releases](https://github.com/nange1107/dsh-omnicat/releases)，下载 `dsh-omnicat-0.1.5.tgz`。
+1. 打开 [Releases](https://github.com/nange1107/dsh-omnicat/releases)，下载 `dsh-omnicat-0.1.6.tgz`。
 2. 在 DSH 的 **Plugins / 插件** 页面选择「从文件安装」，选中该 `.tgz`。
 3. 安装后在左侧边栏底部点击「全能猫 AI」即可打开面板。
 

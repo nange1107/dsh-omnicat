@@ -23,7 +23,7 @@
 cd plugins/dsh-wanfa
 git init
 git add .
-git commit -m "feat: Wanfa AI sidebar plugin for DeepSeek Harness"
+git commit -m "feat: OmniCat AI sidebar plugin for DeepSeek Harness"
 git branch -M main
 git remote add origin https://github.com/<owner>/wanfagame-dsh.git
 git push -u origin main
@@ -63,10 +63,10 @@ url: https://github.com/<owner>/wanfagame-dsh
 category: usage
 description:
   en: >-
-    Wanfa AI sidebar for DeepSeek Harness: balance, gift credit, daily usage,
+    OmniCat AI sidebar for DeepSeek Harness: balance, gift credit, daily usage,
     peak/off-peak DeepSeek & GLM prices, API keys, and one-click connectivity test.
   zh: >-
-    万法 AI 的 DeepSeek Harness 侧边栏插件：余额、赠送金、今日用量、
+    全能猫 AI 的 DeepSeek Harness 侧边栏插件：余额、赠送金、今日用量、
     DeepSeek/GLM 分时价格、API Key 管理与一键连通性测试。
 icon: https://raw.githubusercontent.com/<owner>/wanfagame-dsh/main/icon.png
 ```

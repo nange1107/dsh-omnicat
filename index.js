@@ -1,9 +1,9 @@
 /**
- * 万法 AI · DeepSeek Harness 插件（Host 半边）
+ * 全能猫 AI · DeepSeek Harness 插件（Host 半边）
  *
  * 只做三件事：
  *  1. 把站点会话 Cookie 保存在本机凭证库（不落浏览器 localStorage）；
- *  2. 代浏览器访问万法 AI 的公开接口与用户接口，避免跨域；
+ *  2. 代浏览器访问全能猫 AI 的公开接口与用户接口，避免跨域；
  *  3. 提供 /api/wanfa/* 本地路由给 Client 半边调用。
  *
  * 不保存邮箱密码，不转发上游密钥，不绕过站点计费。
@@ -170,7 +170,7 @@ async function storedSession(ctx) {
 
 async function requireSession(ctx) {
   const cookie = await storedSession(ctx);
-  if (!cookie) throw new ApiError(401, '请先登录万法 AI 账号', 'not_logged_in');
+  if (!cookie) throw new ApiError(401, '请先登录全能猫 AI 账号', 'not_logged_in');
   return cookie;
 }
 

@@ -1,8 +1,8 @@
-# 万法 AI · Wanfa AI for DeepSeek Harness
+# 全能猫 AI · OmniCat AI for DeepSeek Harness
 
-在 DeepSeek Harness 侧边栏里直接查看 **万法 AI** 账户余额、赠送金、今日用量、DeepSeek / GLM 分时价格和 API Key，并可以一键做一次真实连通性测试。
+在 DeepSeek Harness 侧边栏里直接查看 **全能猫 AI** 账户余额、赠送金、今日用量、DeepSeek / GLM 分时价格和 API Key，并可以一键做一次真实连通性测试。
 
-> 万法 AI：OpenAI 兼容的 DeepSeek / GLM API 中转，按 token 计费，支持人民币充值与赠送金。
+> 全能猫 AI：OpenAI 兼容的 DeepSeek / GLM API 中转，按 token 计费，支持人民币充值与赠送金。
 
 ![概览](docs/overview.png)
 
@@ -19,15 +19,15 @@
 
 插件市场上架后，可在 DSH 的 **Plugins / 插件** 页面搜索 `wanfagame-dsh` 安装。上架前也可以从 GitHub Release 下载预构建包：
 
-1. 打开 [Releases](https://github.com/nange1107/dsh-wanfa/releases)，下载 `wanfagame-dsh-0.1.1.tgz`。
+1. 打开 [Releases](https://github.com/nange1107/dsh-wanfa/releases)，下载 `wanfagame-dsh-0.1.2.tgz`。
 2. 在 DSH 的 **Plugins / 插件** 页面选择「从文件安装」，选中该 `.tgz`。
-3. 安装后在左侧边栏底部点击「万法 AI」即可打开面板。
+3. 安装后在左侧边栏底部点击「全能猫 AI」即可打开面板。
 
 本地开发时也可以把本仓库目录直接作为插件安装。
 
 ## 使用
 
-1. 打开面板，输入万法 AI 的注册邮箱和密码，点击「登录」。
+1. 打开面板，输入全能猫 AI 的注册邮箱和密码，点击「登录」。
 2. 登录成功后，概览页会自动加载余额与今日用量。
 3. 在「模型价格」查看当前时段与官方价对照。
 4. 在「API Key」创建 Key；完整 Key 只显示一次，请立即复制保存。
@@ -70,7 +70,7 @@ npm pack --dry-run
 
 ## 兼容性
 
-- 站点需提供万法 AI 的公开 API（`/api/public/*`、`/api/auth/login`、`/api/me`、`/api/keys`、`/api/me/quick-test`）。
+- 站点需提供全能猫 AI 的公开 API（`/api/public/*`、`/api/auth/login`、`/api/me`、`/api/keys`、`/api/me/quick-test`）。
 - 需要 DSH 支持 `sidebar.footer.action` slot（当前 0.2.x 版本已支持）。
 - 默认站点 `https://wanfagame.com` 可在登录页修改。
 

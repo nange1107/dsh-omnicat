@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "万法 AI",
-    "description": "在侧边栏查看万法 AI 余额、赠送金、今日本月用量、高峰/空闲模型价格与 API Key，并一键测试模型连通性。",
+    "title": "全能猫 AI",
+    "description": "在侧边栏查看全能猫 AI 余额、赠送金、今日本月用量、高峰/空闲模型价格与 API Key，并一键测试模型连通性。",
     "detail": "docs/DETAIL.md"
   }
 }

@@ -1,5 +1,5 @@
 /**
- * 万法 AI · DeepSeek Harness 插件（Client 半边）
+ * 全能猫 AI · DeepSeek Harness 插件（Client 半边）
  *
  * 侧边栏底部一个入口，点开为浮层面板：登录、余额、今日用量、模型分时价、
  * API Key、一键连通性测试。所有网络请求都走 Host 的 /api/wanfa/*，
@@ -17,10 +17,10 @@ window.__ModuleLoader__.load({
     const BASE_KEY = 'wanfagame.dsh.baseUrl';
 
     const ZH = {
-      'action.title': '万法 AI',
-      'panel.title': '万法 AI',
+      'action.title': '全能猫 AI',
+      'panel.title': '全能猫 AI',
       'panel.subtitle': '一个 Key，接入前沿大模型',
-      'panel.loginTitle': '连接你的万法 AI 账号',
+      'panel.loginTitle': '连接你的全能猫 AI 账号',
       'panel.loginDesc': '登录后在这里查看余额、用量与 Key；密码只用于本次登录，不会写入磁盘。',
       'field.baseUrl': '站点地址',
       'field.email': '邮箱',
@@ -89,10 +89,10 @@ window.__ModuleLoader__.load({
     };
 
     const EN = {
-      'action.title': 'Wanfa AI',
-      'panel.title': 'Wanfa AI',
+      'action.title': 'OmniCat AI',
+      'panel.title': 'OmniCat AI',
       'panel.subtitle': 'One key for frontier models',
-      'panel.loginTitle': 'Connect your Wanfa AI account',
+      'panel.loginTitle': 'Connect your OmniCat AI account',
       'panel.loginDesc': 'Sign in to see balance, usage and keys. Your password is used once and never written to disk.',
       'field.baseUrl': 'Site URL',
       'field.email': 'Email',
@@ -256,26 +256,18 @@ window.__ModuleLoader__.load({
       return period === 'offpeak' ? t('period.offpeak') : t('period.peak');
     }
 
+    const OMNICAT_MARK = 'data:image/png;base64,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';
+
     function Logo({ size = 34 }) {
-      return h(
-        'svg',
-        { width: size, height: size, viewBox: '0 0 512 512', 'aria-hidden': true, style: { display: 'block', flex: 'none' } },
-        h('defs', { key: 'd' },
-          h('linearGradient', { id: 'wf-logo-bg', x1: '0', y1: '0', x2: '1', y2: '1' },
-            h('stop', { offset: '0', stopColor: '#12243f' }),
-            h('stop', { offset: '1', stopColor: '#3b1e5e' }))),
-        h('rect', { width: '512', height: '512', rx: '116', fill: 'url(#wf-logo-bg)' }),
-        h('path', {
-          d: 'M120 170 L186 350 L256 226 L326 350 L392 170',
-          fill: 'none',
-          stroke: '#ffffff',
-          strokeWidth: '26',
-          strokeLinecap: 'round',
-          strokeLinejoin: 'round',
-        }),
-        h('circle', { cx: '375', cy: '141', r: '23', fill: '#ffc45c' }),
-        h('rect', { x: '120', y: '404', width: '272', height: '12', rx: '6', fill: '#50dcff' }),
-      );
+      return h('img', {
+        src: OMNICAT_MARK,
+        width: size,
+        height: size,
+        alt: '',
+        'aria-hidden': true,
+        draggable: false,
+        style: { display: 'block', flex: 'none', borderRadius: Math.round(size * 0.22) },
+      });
     }
 
     function Spinner({ size = 14 }) {
@@ -892,7 +884,7 @@ window.__ModuleLoader__.load({
           h('a', { className: 'wf-dsh-link', href: `${base}/console/topup`, target: '_blank', rel: 'noreferrer' }, t('links.topup')),
           h('a', { className: 'wf-dsh-link', href: `${base}/console/docs`, target: '_blank', rel: 'noreferrer' }, t('links.docs')),
           h('a', { className: 'wf-dsh-link', href: `${base}/status`, target: '_blank', rel: 'noreferrer' }, t('links.status')),
-          h('span', { style: { marginLeft: 'auto', fontSize: 10, color: 'var(--dsw-alias-label-secondary)' } }, 'Wanfa AI'),
+          h('span', { style: { marginLeft: 'auto', fontSize: 10, color: 'var(--dsw-alias-label-secondary)' } }, 'OmniCat AI'),
         ),
       );
     }
@@ -1047,7 +1039,7 @@ window.__ModuleLoader__.load({
         ctx.effect(() => ctx.locale.register(NS, { zh: ZH, en: EN }));
         const Action = (props) => h(SidebarAction, { ...props, __ctx: ctx });
         ctx.slots.inject('sidebar.footer.action', () =>
-          ctx.slots.register({ name: 'sidebar.footer.action', id: 'wanfagame-dsh', order: 110, label: 'Wanfa AI' }, Action),
+          ctx.slots.register({ name: 'sidebar.footer.action', id: 'wanfagame-dsh', order: 110, label: 'OmniCat AI' }, Action),
         );
       },
     };

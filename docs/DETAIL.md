@@ -1,6 +1,6 @@
-# 万法 AI for DeepSeek Harness
+# 全能猫 AI for DeepSeek Harness
 
-把万法 AI 的账户能力放进 DeepSeek Harness：不用离开 DSH，就能看余额、查价格、管理 API Key，并做一次真实连通性测试。
+把全能猫 AI 的账户能力放进 DeepSeek Harness：不用离开 DSH，就能看余额、查价格、管理 API Key，并做一次真实连通性测试。
 
 ## 它解决什么问题
 
@@ -24,7 +24,7 @@
 
 ## 登录与凭据
 
-- 使用万法 AI 的注册邮箱 + 密码登录，换取站点会话 Cookie。
+- 使用全能猫 AI 的注册邮箱 + 密码登录，换取站点会话 Cookie。
 - 密码只在本次登录请求中使用，不落盘。
 - `wf_session` 会话 Cookie 保存在 DSH 本机 credentials 文件（`wanfa.session`），不上传、不写日志。
 - 退出登录会清除本机会话。
@@ -45,7 +45,7 @@ DSH 面板
                     └─ /api/me/quick-test     真实短请求
 ```
 
-插件不代理用户的业务请求；你在其他工具里调用万法 AI API 时，仍然直接访问 `https://wanfagame.com/v1`。
+插件不代理用户的业务请求；你在其他工具里调用全能猫 AI API 时，仍然直接访问 `https://wanfagame.com/v1`。
 
 ## 权限与边界
 
@@ -58,7 +58,7 @@ DSH 面板
 
 - DSH 0.2.x，支持 `sidebar.footer.action`。
 - 站点需暴露公开接口：`/api/public/site`、`/api/public/models`、`/api/public/status`、`/api/auth/login`、`/api/me`、`/api/dashboard`、`/api/keys`、`/api/me/quick-test`。
-- 默认站点为万法 AI；如你是自建站点，在登录页改地址即可。
+- 默认站点为全能猫 AI；如你是自建站点，在登录页改地址即可。
 
 ## 开发
 
